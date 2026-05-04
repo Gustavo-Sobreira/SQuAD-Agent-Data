@@ -1,0 +1,1166 @@
+[{
+  "_id": {
+    "$oid": "69f75a0576eb7977eb138ded"
+  },
+  "run_id": "caf24f91-00c2-446b-9764-56ecf61ff2e2",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:drupal:drupal:11.3.8",
+      "name": "/repos/drupal:11.3.8",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "94395"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "28832",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "12.8",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "0.8",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "575",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "253942",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "269",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "12787",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "1069946"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    }
+  },
+  "project_key": "sma:drupal:drupal:11.3.8",
+  "project_name": "/repos/drupal:11.3.8",
+  "stored_at": "2026-05-03T14:21:57.465069866Z"
+},
+{
+  "_id": {
+    "$oid": "69f762fd76eb7977eb27115f"
+  },
+  "run_id": "20fe36fc-d0a7-4380-8356-378448590385",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:drupal:drupal:11.2.11",
+      "name": "/repos/drupal:11.2.11",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "91225"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "27316",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "10.4",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "0.8",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "571",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "232897",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "267",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "9505",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "958312"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    }
+  },
+  "project_key": "sma:drupal:drupal:11.2.11",
+  "project_name": "/repos/drupal:11.2.11",
+  "stored_at": "2026-05-03T15:00:13.082512287Z"
+},
+{
+  "_id": {
+    "$oid": "69f76b3f76eb7977eb3ad3e6"
+  },
+  "run_id": "48f73120-46cb-4e72-94aa-dd45ba0fa0b0",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:drupal:drupal:11.1.9",
+      "name": "/repos/drupal:11.1.9",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "88894"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "26910",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "10.5",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "0.8",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "619",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "229126",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "262",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "9305",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "933200"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    }
+  },
+  "project_key": "sma:drupal:drupal:11.1.9",
+  "project_name": "/repos/drupal:11.1.9",
+  "stored_at": "2026-05-03T15:35:27.477719284Z"
+},
+{
+  "_id": {
+    "$oid": "69f7739d76eb7977eb55a941"
+  },
+  "run_id": "ab64f11f-85de-4ce7-a05b-940069cad7ad",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:drupal:drupal:11.0.13",
+      "name": "/repos/drupal:11.0.13",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "83859"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "24873",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "10.8",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "0.8",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "607",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "215729",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "251",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "9073",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "889630"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    }
+  },
+  "project_key": "sma:drupal:drupal:11.0.13",
+  "project_name": "/repos/drupal:11.0.13",
+  "stored_at": "2026-05-03T16:11:09.248857641Z"
+},
+{
+  "_id": {
+    "$oid": "69f7758076eb7977eb5c0a0e"
+  },
+  "run_id": "95e21327-fd1c-4bfd-bdc2-3e6f6c89648c",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:joomla:joomla-cms:5.4.5",
+      "name": "/repos/joomla-cms:5.4.5",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "52051"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "7263",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "8.8",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "0.7",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "191",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "68003",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "277",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "2436",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "325609"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "2",
+          "bestValue": false
+        }
+      ]
+    }
+  },
+  "project_key": "sma:joomla:joomla-cms:5.4.5",
+  "project_name": "/repos/joomla-cms:5.4.5",
+  "stored_at": "2026-05-03T16:19:12.467537583Z"
+},
+{
+  "_id": {
+    "$oid": "69f7776f76eb7977eb634620"
+  },
+  "run_id": "352e6617-7f6f-4f86-a744-5225cef30176",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:joomla:joomla-cms:5.3.4",
+      "name": "/repos/joomla-cms:5.3.4",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "51589"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "7219",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "8.7",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "0.7",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "190",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "68096",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "280",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "2456",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "322825"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "2",
+          "bestValue": false
+        }
+      ]
+    }
+  },
+  "project_key": "sma:joomla:joomla-cms:5.3.4",
+  "project_name": "/repos/joomla-cms:5.3.4",
+  "stored_at": "2026-05-03T16:27:27.386785460Z"
+},
+{
+  "_id": {
+    "$oid": "69f7795c76eb7977eb6ae599"
+  },
+  "run_id": "c79dfa77-6c8d-4425-94dc-d0f1442b3ec6",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:joomla:joomla-cms:5.2.6",
+      "name": "/repos/joomla-cms:5.2.6",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "51214"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "7292",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "8.6",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "4.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "0.7",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "189",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "68664",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "279",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "2370",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "319661"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "1",
+          "bestValue": false
+        }
+      ]
+    }
+  },
+  "project_key": "sma:joomla:joomla-cms:5.2.6",
+  "project_name": "/repos/joomla-cms:5.2.6",
+  "stored_at": "2026-05-03T16:35:40.168202962Z"
+},
+{
+  "_id": {
+    "$oid": "69f77ca176eb7977eb78f242"
+  },
+  "run_id": "eee93e21-2890-4edd-abb4-fe6664463003",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:joomla:joomla-cms:5.1.4",
+      "name": "/repos/joomla-cms:5.1.4",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "50374"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "7236",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "8.4",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "4.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "0.7",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "181",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "67939",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "276",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "2293",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "314480"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "1",
+          "bestValue": false
+        }
+      ]
+    }
+  },
+  "project_key": "sma:joomla:joomla-cms:5.1.4",
+  "project_name": "/repos/joomla-cms:5.1.4",
+  "stored_at": "2026-05-03T16:49:37.491824053Z"
+},
+{
+  "_id": {
+    "$oid": "69f77e9576eb7977eb81d0e8"
+  },
+  "run_id": "ad7ac042-8827-4972-a611-a82060bf4909",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:joomla:joomla-cms:5.0.3",
+      "name": "/repos/joomla-cms:5.0.3",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "49601"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "7425",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "8.5",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "0.7",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "180",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "69043",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "300",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "2248",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "308968"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    }
+  },
+  "project_key": "sma:joomla:joomla-cms:5.0.3",
+  "project_name": "/repos/joomla-cms:5.0.3",
+  "stored_at": "2026-05-03T16:57:57.401434902Z"
+},
+{
+  "_id": {
+    "$oid": "69f7815d76eb7977eb8f4b76"
+  },
+  "run_id": "fd552771-09d1-421c-8f64-89f6548af6ea",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:WordPress:WordPress:6.9.4",
+      "name": "/repos/WordPress:6.9.4",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "96961"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "35815",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "5.8",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "4.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "1.3",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "413",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "241151",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "1553",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "3464",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "604900"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "3",
+          "bestValue": false
+        }
+      ]
+    }
+  },
+  "project_key": "sma:WordPress:WordPress:6.9.4",
+  "project_name": "/repos/WordPress:6.9.4",
+  "stored_at": "2026-05-03T17:09:49.467286202Z"
+},
+{
+  "_id": {
+    "$oid": "69f7840976eb7977eb9afb88"
+  },
+  "run_id": "a7789c51-6533-4e2d-8647-ace1f4b58171",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:WordPress:WordPress:6.8.5",
+      "name": "/repos/WordPress:6.8.5",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "95608"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "35623",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "5.9",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "4.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "1.3",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "419",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "238899",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "1546",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "3678",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "600270"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "3",
+          "bestValue": false
+        }
+      ]
+    }
+  },
+  "project_key": "sma:WordPress:WordPress:6.8.5",
+  "project_name": "/repos/WordPress:6.8.5",
+  "stored_at": "2026-05-03T17:21:13.752456695Z"
+},
+{
+  "_id": {
+    "$oid": "69f786b976eb7977eba797ea"
+  },
+  "run_id": "7cdbc576-dc11-45ff-b868-e60b6760bcd0",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:WordPress:WordPress:6.7.5",
+      "name": "/repos/WordPress:6.7.5",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "95080"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "35554",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "5.9",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "4.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "1.3",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "422",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "238114",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "1538",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "3642",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "597468"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "3",
+          "bestValue": false
+        }
+      ]
+    }
+  },
+  "project_key": "sma:WordPress:WordPress:6.7.5",
+  "project_name": "/repos/WordPress:6.7.5",
+  "stored_at": "2026-05-03T17:32:41.160276467Z"
+},
+{
+  "_id": {
+    "$oid": "69f7894c76eb7977ebb42bc2"
+  },
+  "run_id": "25d511a6-cc32-4c0b-96dc-201a16fa898f",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:WordPress:WordPress:6.6.5",
+      "name": "/repos/WordPress:6.6.5",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "93345"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "35143",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "5.9",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "4.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "1.3",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "420",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "234300",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "1562",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "3629",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "590086"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "3",
+          "bestValue": false
+        }
+      ]
+    }
+  },
+  "project_key": "sma:WordPress:WordPress:6.6.5",
+  "project_name": "/repos/WordPress:6.6.5",
+  "stored_at": "2026-05-03T17:43:40.801459690Z"
+},
+{
+  "_id": {
+    "$oid": "69f78bee76eb7977ebc0ae3b"
+  },
+  "run_id": "ef11d4ed-c1da-4b72-8395-c571295e2df6",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:WordPress:WordPress:6.5.8",
+      "name": "/repos/WordPress:6.5.8",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "coverage",
+          "value": "0.0",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "92822"
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "35099",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "6.0",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "4.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_debt_ratio",
+          "value": "1.3",
+          "bestValue": false
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "418",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "233521",
+          "bestValue": false
+        },
+        {
+          "metric": "bugs",
+          "value": "1552",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "3615",
+          "bestValue": false
+        },
+        {
+          "metric": "ncloc",
+          "value": "587346"
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "3",
+          "bestValue": false
+        }
+      ]
+    }
+  },
+  "project_key": "sma:WordPress:WordPress:6.5.8",
+  "project_name": "/repos/WordPress:6.5.8",
+  "stored_at": "2026-05-03T17:54:54.728714139Z"
+},
+{
+  "_id": {
+    "$oid": "69f7b60376eb7977ebab6c26"
+  },
+  "run_id": "fa309b18-3ec7-4adf-8a07-44623425ee0f",
+  "metric_keys": "bugs,reliability_rating,vulnerabilities,security_hotspots,security_rating,code_smells,sqale_index,sqale_debt_ratio,coverage,duplicated_lines_density,duplicated_blocks,ncloc,complexity",
+  "metrics": {
+    "component": {
+      "key": "sma:drupal:drupal:11.0.0",
+      "name": "/repos/drupal:11.0.0",
+      "qualifier": "TRK",
+      "measures": []
+    }
+  },
+  "project_key": "sma:drupal:drupal:11.0.0",
+  "project_name": "/repos/drupal:11.0.0",
+  "stored_at": "2026-05-03T20:54:27.104430087Z"
+}]
